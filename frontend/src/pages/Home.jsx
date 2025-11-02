@@ -69,7 +69,7 @@ const Home = () => {
             </p>
             <Link to="/contact" className="btn-hero">REQUEST A DEMO</Link>
           </div>
-          <div className="hero-mockup">
+          <div className="hero-mockup" style={{ transform: `translateY(${scrollY * 0.1}px)` }}>
             <img 
               src="https://cdn.prod.website-files.com/68529e1f6436d005a0ac2c80/6895cc859d1f96a983ce6021_Note.png" 
               alt="Clinical Note" 
