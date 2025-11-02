@@ -64,50 +64,135 @@
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
-.hero-mockup {
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, #b8dae8 0%, #9dc8dc 100%);
+  padding: 80px 0 60px;
+  position: relative;
+  overflow: visible;
+}
+
+.hero-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.hero-content {
+  animation: fadeInUp 1s ease-out;
+  z-index: 10;
+  position: relative;
+}
+
+.hero-title {
+  font-size: 64px;
+  font-weight: 300;
+  line-height: 1.1;
+  margin-bottom: 24px;
+  color: #000000;
+  letter-spacing: -0.5px;
+}
+
+.text-blue {
+  color: #5ba4c4;
+  font-weight: 300;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #2d3748;
+  margin-bottom: 40px;
+  max-width: 500px;
+}
+
+.btn-hero {
+  background: #000000;
+  color: #ffffff;
+  padding: 16px 32px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.btn-hero:hover {
+  background: #333333;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.hero-mockup-container {
   position: relative;
   animation: fadeIn 1s ease-out 0.3s both;
+  min-height: 550px;
   display: flex;
-  justify-content: center;
   align-items: center;
-  min-height: 500px;
+  justify-content: center;
+}
+
+.hero-waves {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  opacity: 0.6;
+}
+
+.hero-mockup-wrapper {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 700px;
+  height: 500px;
 }
 
 .mockup-note {
-  width: 100%;
-  max-width: 450px;
-  border-radius: 20px;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 420px;
+  height: auto;
+  border-radius: 16px;
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.15);
   transition: transform 0.5s ease;
-  position: relative;
   z-index: 2;
 }
 
 .mockup-note:hover {
-  transform: translateY(-10px) scale(1.02);
+  transform: translateY(-50%) scale(1.02);
 }
 
-.mockup-recorder {
+.mockup-phone-container {
   position: absolute;
-  bottom: 30px;
-  right: -80px;
+  right: 0;
+  top: 20px;
+  z-index: 3;
   animation: float 3s ease-in-out infinite;
-  z-index: 1;
 }
 
 @keyframes float {
   0%, 100% { 
-    transform: translateY(0) rotate(0deg); 
+    transform: translateY(0) rotate(-2deg); 
   }
   50% { 
-    transform: translateY(-15px) rotate(2deg); 
+    transform: translateY(-15px) rotate(0deg); 
   }
 }
 
-.recorder-image {
-  width: 280px;
+.mockup-phone {
+  width: 320px;
   height: auto;
-  filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.1));
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.15));
 }
 
 /* Partners Carousel */
