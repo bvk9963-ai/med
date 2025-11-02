@@ -5,67 +5,6 @@
 
 /* Hero Section */
 .hero-section {
-  background: linear-gradient(135deg, #d4ebf2 0%, #a8d5e2 100%);
-  padding: 100px 0 80px;
-  position: relative;
-  overflow: hidden;
-}
-
-.hero-container {
-  max-width: 1440px;
-  margin: 0 auto;
-  padding: 0 40px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 80px;
-  align-items: center;
-}
-
-.hero-content {
-  animation: fadeInUp 1s ease-out;
-}
-
-.hero-title {
-  font-size: 64px;
-  font-weight: 400;
-  line-height: 1.1;
-  margin-bottom: 24px;
-  color: #000000;
-}
-
-.text-blue {
-  color: #4a9fbe;
-}
-
-.hero-subtitle {
-  font-size: 18px;
-  line-height: 1.6;
-  color: #333333;
-  margin-bottom: 40px;
-  max-width: 500px;
-}
-
-.btn-hero {
-  background: #000000;
-  color: #ffffff;
-  padding: 16px 40px;
-  border-radius: 50px;
-  text-decoration: none;
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 1px;
-  display: inline-block;
-  transition: all 0.3s ease;
-}
-
-.btn-hero:hover {
-  background: #333333;
-  transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-}
-
-/* Hero Section */
-.hero-section {
   background: linear-gradient(135deg, #b8dae8 0%, #9dc8dc 100%);
   padding: 80px 0 60px;
   position: relative;
