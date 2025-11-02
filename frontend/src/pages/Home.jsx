@@ -69,18 +69,25 @@ const Home = () => {
             </p>
             <Link to="/contact" className="btn-hero">REQUEST A DEMO</Link>
           </div>
-          <div className="hero-mockup" style={{ transform: `translateY(${scrollY * 0.1}px)` }}>
+          <div className="hero-mockup-container" style={{ transform: `translateY(${scrollY * 0.1}px)` }}>
             <img 
-              src="https://cdn.prod.website-files.com/68529e1f6436d005a0ac2c80/6895cc859d1f96a983ce6021_Note.png" 
-              alt="Clinical Note" 
-              className="mockup-note"
+              src="https://cdn.prod.website-files.com/68529e1f6436d005a0ac2c80/68543b346eee76153a6d58f0_waves.svg" 
+              alt="Waves" 
+              className="hero-waves"
             />
-            <div className="mockup-recorder">
+            <div className="hero-mockup-wrapper">
               <img 
-                src="https://cdn.prod.website-files.com/68529e1f6436d005a0ac2c80/6895c64aa3fc292cc44ae5e0_iPhone%20recording.svg" 
-                alt="Recording" 
-                className="recorder-image"
+                src="https://cdn.prod.website-files.com/68529e1f6436d005a0ac2c80/6895cc859d1f96a983ce6021_Note.png" 
+                alt="Clinical Note" 
+                className="mockup-note"
               />
+              <div className="mockup-phone-container">
+                <img 
+                  src="https://cdn.prod.website-files.com/68529e1f6436d005a0ac2c80/6895c64aa3fc292cc44ae5e0_iPhone%20recording.svg" 
+                  alt="Recording" 
+                  className="mockup-phone"
+                />
+              </div>
             </div>
           </div>
         </div>
